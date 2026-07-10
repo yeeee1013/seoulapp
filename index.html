@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071a38">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="SEOUL STAR">
+  <title>SEOUL STAR LOG｜首爾旅行</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <main class="app-shell">
+    <header class="topbar">
+      <button class="logo" data-go="home" aria-label="回首頁"><span>✦</span></button>
+      <div class="brand">
+        <b>SEOUL STAR LOG</b>
+        <small>우리의 서울 · 2026.07.13—07.17</small>
+      </div>
+      <button class="round-btn" id="moreBtn" aria-label="更多功能">⋯</button>
+    </header>
+
+    <section class="view active" id="view-home"></section>
+    <section class="view" id="view-itinerary"></section>
+    <section class="view" id="view-shop"></section>
+    <section class="view" id="view-places"></section>
+    <section class="view" id="view-guide"></section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="主要選單">
+    <button class="nav-btn active" data-view="home"><span>✦</span><b>首頁</b></button>
+    <button class="nav-btn" data-view="itinerary"><span>▤</span><b>行程</b></button>
+    <button class="nav-btn" data-view="shop"><span>♡</span><b>購物</b></button>
+    <button class="nav-btn" data-view="places"><span>⌖</span><b>地點</b></button>
+    <button class="nav-btn" data-view="guide"><span>!</span><b>提醒</b></button>
+  </nav>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-sheet">
+      <div class="grab"></div>
+      <button class="modal-close" id="modalClose" aria-label="關閉">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
